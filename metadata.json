@@ -1,0 +1,7 @@
+{
+  "name": "PressScribe Pro - AI Journalist Assistant",
+  "description": "Hệ thống chuyển đổi giọng nói thành văn bản chuyên nghiệp: Lọc tiếng ồn, nhận diện người nói, phân tích ngữ pháp, thực thể (NER) và quản lý lịch sử thông minh.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
